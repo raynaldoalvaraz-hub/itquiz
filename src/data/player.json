@@ -1,0 +1,75 @@
+{
+  "name": "João Félix",
+  "fullName": "João Félix Sequeira",
+  "number": 79,
+  "position": "Forward / Attacking Midfielder",
+  "nationality": "Portugal",
+  "birthDate": "10 November 1999",
+  "birthPlace": "Viseu, Portugal",
+  "height": "1.81 m",
+  "currentClub": "Al-Nassr",
+  "preferredFoot": "Right",
+
+  "images": {
+    "hero": "/joao.jpg",
+    "about": "/felix.webp"
+  },
+
+  "bio": "João Félix Sequeira เป็นนักฟุตบอลชาวโปรตุเกสที่มีความโดดเด่นด้านเทคนิค การควบคุมบอล การสร้างสรรค์เกม และการเล่นเกมรุก สามารถเล่นได้ทั้งตำแหน่งกองหน้าและกองกลางตัวรุก",
+
+  "career": [
+    {
+      "year": "2015 - 2018",
+      "club": "Benfica B",
+      "description": "เริ่มต้นเส้นทางฟุตบอลอาชีพกับ Benfica B และพัฒนาฝีเท้าจากระบบเยาวชนของสโมสร"
+    },
+    {
+      "year": "2018 - 2019",
+      "club": "Benfica",
+      "description": "แจ้งเกิดกับทีมชุดใหญ่ของ Benfica และกลายเป็นหนึ่งในดาวรุ่งที่น่าจับตามองของยุโรป"
+    },
+    {
+      "year": "2019 - 2024",
+      "club": "Atlético Madrid",
+      "description": "ย้ายไปร่วมทีม Atlético Madrid และลงเล่นในระดับสูงของฟุตบอลยุโรป"
+    },
+    {
+      "year": "2023",
+      "club": "Chelsea",
+      "description": "ย้ายมาร่วม Chelsea ด้วยสัญญายืมตัวและลงเล่นในพรีเมียร์ลีก"
+    },
+    {
+      "year": "2023 - 2024",
+      "club": "Barcelona",
+      "description": "ย้ายไปเล่นให้ Barcelona ด้วยสัญญายืมตัว"
+    },
+    {
+      "year": "2024 - 2025",
+      "club": "Chelsea",
+      "description": "กลับมาร่วม Chelsea และเดินหน้าต่อในเส้นทางฟุตบอลอังกฤษ"
+    },
+    {
+      "year": "2025 - Present",
+      "club": "Al-Nassr",
+      "description": "เริ่มต้นบทใหม่ในอาชีพกับ Al-Nassr"
+    }
+  ],
+
+  "achievements": [
+    {
+      "title": "La Liga Champion",
+      "year": "2020/21",
+      "club": "Atlético Madrid"
+    },
+    {
+      "title": "UEFA Nations League",
+      "year": "2019",
+      "club": "Portugal"
+    },
+    {
+      "title": "Chelsea",
+      "year": "2022/23",
+      "club": "Chelsea"
+    }
+  ]
+}
